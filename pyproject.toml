@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netdiag-lite"
+version = "0.1.0"
+description = "A beginner-friendly command-line network diagnostics tool."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "NetDiag Lite contributors"}]
+keywords = ["networking", "diagnostics", "dns", "helpdesk", "tcp"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Education",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: System :: Networking",
+]
+
+[project.scripts]
+netdiag = "netdiag_lite.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
